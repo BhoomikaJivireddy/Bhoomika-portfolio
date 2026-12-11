@@ -6,7 +6,7 @@ window.PORTFOLIO = {
   email: 'bhoomikajivireddy@gmail.com',
   github: 'https://github.com/BhoomikaJivireddy',
   linkedin: 'https://www.linkedin.com/in/bhoomika-jivireddy-b5101034a/',
-  photo: 'assets/dp.jpg',
+  photo: 'assets/dp.png',
 
   about: [
     "I'm a 3rd-year B.Tech student in Computer Science and Engineering (Artificial Intelligence) at Vignan's Institute of Information Technology. I enjoy understanding how software systems work behind the screen, which is why I focus on Java and backend development.",
